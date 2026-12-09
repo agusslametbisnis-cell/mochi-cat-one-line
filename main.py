@@ -10,7 +10,7 @@ import os
 
 LINE = (
     "Mochi, my grey tabby, steals hair ties at 4 a.m., "
-    "hides them under the fridge, then sits on my keyboard "
+    "stashes them under the fridge, then sits on my keyboard "
     "during work calls like a tiny landlord collecting rent in purrs."
 )
 
